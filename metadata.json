@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Assistant",
+  "description": "An interactive multimodal AI workspace powered by Gemini 3.6 Flash with chat, vision, web search grounding, image generation, and speech synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
